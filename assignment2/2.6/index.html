@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Rating Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Movie Rating Tracker</h1>
+            <p class="subtitle">Track and rate your favorite movies!</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <button onclick="startMovieRating()" class="btn primary">Start Rating Movies</button>
+                <button onclick="resetProgram()" class="btn reset">Reset</button>
+                <button onclick="showSampleData()" class="btn sample">Show Sample</button>
+            </div>
+
+            <div id="output" class="output">
+                <div class="welcome-message">
+                    <h2>Welcome to Movie Rating Tracker!</h2>
+                    <p>Click "Start Rating Movies" to begin adding your favorite movies and ratings.</p>
+                    <p>Rate movies on a scale of 1 to 5 stars.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

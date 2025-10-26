@@ -1,0 +1,31 @@
+document.addEventListener("DOMContentLoaded", () => {
+  const scoreInput = document.getElementById("score");
+  const result = document.getElementById("result");
+  const button = document.getElementById("calculate");
+
+  button.addEventListener("click", () => {
+    const score = Number(scoreInput.value);
+    let grade;
+
+    if (score >= 0 && score <= 39) {
+      grade = 0;
+    } else if (score <= 51) {
+      grade = 1;
+    } else if (score <= 63) {
+      grade = 2;
+    } else if (score <= 75) {
+      grade = 3;
+    } else if (score <= 87) {
+      grade = 4;
+    } else if (score <= 100) {
+      grade = 5;
+    } else {
+      result.textContent = "Please enter a valid score between 0 and 100.";
+      result.style.color = "red";
+      return;
+    }
+
+    result.innerHTML = `Your grade is: <b>${grade}</b>`;
+    result.style.color = "green";
+  });
+});
